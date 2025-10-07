@@ -1,6 +1,7 @@
 import wollok.game.*
 import objetos.*
 
+
 program futbolito{
 
 	game.addVisual(lionel)
@@ -11,7 +12,7 @@ program futbolito{
 	keyboard.enter().onPressDo({game.say(lionel, "Vamos Argentina!")})
 	keyboard.left().onPressDo({lionel.retroceder()})
 	keyboard.right().onPressDo({lionel.avanzar()})
-
+	keyboard.p().onPressDo({lionel.patear()})
 	game.start()
 
 

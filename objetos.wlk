@@ -17,10 +17,34 @@ object lionel {
 		position = game.at((game.width() - 1).min(position.x() + 1), position.y()) 
 	}
 	
+	
+	method patear(){
+
+		pelota.mePatearon()
+
+	}
+
+	// method validacionPelota(){
+	//	if(not self.estoyEnPelota()){
+	//		self.error("no puedo patear, no hay pelota")
+	//	}
+	//}
+
+	method estoyEnPelota(){
+		
+
 }
+
+
 
 
 object pelota {
 	const property image="pelota.png"
 	var property position = game.at(5,5)	
+
+
+	
+	method mePatearon(){
+		position = game.at((game.width() - 1).min(position.x() + 3 ), position.y())
+	}
 }
