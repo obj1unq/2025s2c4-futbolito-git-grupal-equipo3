@@ -30,8 +30,6 @@ object lionel {
 	//	}
 	//}
 
-	method estoyEnPelota(){
-		
 
 }
 
@@ -41,10 +39,17 @@ object lionel {
 object pelota {
 	const property image="pelota.png"
 	var property position = game.at(5,5)	
-
+	var jugador = lionel
 
 	
 	method mePatearon(){
 		position = game.at((game.width() - 1).min(position.x() + 3 ), position.y())
 	}
+
+	 method validacionPelota(){
+	   if ( not (self.position() == jugador.position())){
+		self.error("no puedo patear la pelota")
+	   }
+
+}
 }
